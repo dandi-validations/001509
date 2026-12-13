@@ -1,0 +1,32 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 05:58:08,917 [    INFO] Validating 11 files
+2026-12-13 05:58:09,204 [    INFO] [1/11] sub-Mouse163/ses-20240623T113359/miniscope2024-06-23T11_33_59.avi: OK
+2026-12-13 05:58:09,282 [    INFO] [2/11] sub-Mouse163/ses-20240623T113359/behaviorLinear2024-06-23T11_33_59.avi: OK
+2026-12-13 05:58:09,362 [    INFO] [3/11] sub-Mouse163/ses-20240617T165310/behavior2024-06-17T16_53_10.avi: OK
+2026-12-13 05:58:09,438 [    INFO] [4/11] sub-Mouse163/ses-20240617T165310/miniscope2024-06-17T16_53_10.avi: OK
+2026-12-13 05:58:09,519 [    INFO] [5/11] sub-Mouse163/ses-20240619T095005/miniscope2024-06-19T09_50_05.avi: OK
+2026-12-13 05:58:09,594 [    INFO] [6/11] sub-Mouse163/ses-20240625T162840/behaviorLinear2024-06-25T16_28_40.avi: OK
+2026-12-13 05:58:09,678 [    INFO] [7/11] sub-Mouse163/ses-20240625T162840/behavior2024-06-25T16_28_40.avi: OK
+2026-12-13 05:58:09,761 [    INFO] [8/11] sub-Mouse163/ses-20240625T162840/miniscope2024-06-25T16_28_40.avi: OK
+2026-12-13 05:58:09,841 [    INFO] [9/11] sub-Mouse163/ses-20240622T161813/behaviorLinear2024-06-22T16_18_13.avi: OK
+2026-12-13 05:58:09,916 [    INFO] [10/11] sub-Mouse163/ses-20240622T161813/behavior2024-06-22T16_18_13.avi: OK
+2026-12-13 05:58:09,991 [    INFO] [11/11] sub-Mouse163/ses-20240622T161813/miniscope2024-06-22T16_18_13.avi: OK
+2026-12-13 05:58:09,993 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 11
+By severity:
+  INFO: 11
+By validator:
+  dandi: 11
+By standard:
+  DANDI-LAYOUT: 11
+2026-12-13 05:58:09,993 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.58.06Z-4115.log
+2026-12-13 05:58:10,761 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.58.10Z-4802.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
